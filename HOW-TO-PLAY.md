@@ -37,6 +37,8 @@ Una vez seleccionado nuestro squad podremos generar o mover nuestros marines que
 | **Click_L** | Si hacemos click izquierdo generaremos un Marine espacial en el caso de que tengamos recursos para ello |
 | **Click_R** | Si hacemos click derecho moveremos a nuestro squad a una nueva posicion |
 
+Podras invocar un marine  con un coste de 10 Cristales, comienzas la partida con 50 cristales, por cada zerg que aniquiles obtendras 10 cristales y ademas cada 5 segundos tu base generara un cristal mas, no abuses de ellos y comienza la batalla.
+
 
 
 
